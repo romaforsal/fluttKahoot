@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "87765410925",
+    "project_id": "fluttkahoot",
+    "storage_bucket": "fluttkahoot.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:87765410925:android:038ac4379eac34f9ed8b64",
+        "android_client_info": {
+          "package_name": "com.example.kahoot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQAcT2nw1346pZsZKZ475ZDROfBOYy3gU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
